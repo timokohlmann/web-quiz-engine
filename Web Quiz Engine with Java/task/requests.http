@@ -1,0 +1,5 @@
+### Quiz abrufen
+GET http://localhost:8889/api/quiz
+
+### Antwort senden
+POST http://localhost:8889/api/quiz?answer=2
