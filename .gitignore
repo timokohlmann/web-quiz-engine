@@ -62,3 +62,4 @@ lesson-remote-info.yaml
 # Local configuration
 application-local.properties
 application-local.yml
+!gradle/wrapper/gradle-wrapper.jar
