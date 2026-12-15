@@ -63,3 +63,4 @@ lesson-remote-info.yaml
 application-local.properties
 application-local.yml
 !gradle/wrapper/gradle-wrapper.jar
+task.html
