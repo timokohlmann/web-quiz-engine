@@ -47,9 +47,6 @@ cd web-quiz-engine
 
 The API runs on `http://localhost:8889`.
 
-## Background
-
-Developed as part of the Hyperskill Java Backend Developer learning path.
 
 ## License
 
